@@ -1,0 +1,51 @@
+:root {
+  --ink: #071512;
+  --ink-soft: #12221e;
+  --fog: #e7f1ec;
+  --fog-dim: #c5d6ce;
+  --mist: #9bb5aa;
+  --signal: #5cffc2;
+  --signal-deep: #12a67a;
+  --warn: #ff8f6b;
+  --surface: rgba(7, 21, 18, 0.72);
+  --line: rgba(92, 255, 194, 0.18);
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Sora', sans-serif;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-body);
+  color: var(--fog);
+  background: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(92, 255, 194, 0.28);
+  color: #fff;
+}
