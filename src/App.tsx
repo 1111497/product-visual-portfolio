@@ -4,16 +4,16 @@ import './App.css'
 
 const pillars = [
   {
-    title: '干净出口谱系',
-    body: '节点来自低污染住宅与移动出口，减少机房指纹与批量污染痕迹。',
+    title: '专属干净出口',
+    body: '独立线路与受管节点，降低共享拥塞与抖动，让访问路径更可预期。',
   },
   {
-    title: '环境一致性',
-    body: '时区、语言、TLS 与设备画像对齐，避免“分数看起来高、细节对不上”。',
+    title: '链路健康可见',
+    body: '延迟、丢包与可用性实时可观测，异常节点自动摘除，不必盲猜。',
   },
   {
-    title: '持续净网',
-    body: '实时剔除被标记出口，把环境监测维持在可信区间，而不是一次性冲分。',
+    title: '持续净网运维',
+    body: '按区域与容量弹性调度，把网络健康分维持在稳定区间，而不是临时补丁。',
   },
 ]
 
@@ -27,7 +27,7 @@ export default function App() {
         </a>
         <nav className="nav__links" aria-label="主导航">
           <a href="#problem">痛点</a>
-          <a href="#score">分数</a>
+          <a href="#score">健康分</a>
           <a href="#method">方法</a>
         </nav>
         <a className="nav__cta" href="#access">
@@ -43,11 +43,11 @@ export default function App() {
             <p className="hero__brand">LUCID</p>
             <h1 id="hero-title">纯净代理网络</h1>
             <p className="hero__lede">
-              环境监测太低时，流量再便宜也站不住。LUCID 用干净出口把信任分拉回可用区间。
+              链路健康分太低时，业务再贵也跑不快。LUCID 用干净出口把延迟与稳定性拉回可用区间。
             </p>
             <div className="hero__actions">
               <a className="btn btn--primary" href="#access">
-                提升环境分
+                提升健康分
               </a>
               <a className="btn btn--ghost" href="#score">
                 看分数对比
@@ -55,7 +55,7 @@ export default function App() {
             </div>
           </div>
           <div className="hero__meter" aria-hidden="true">
-            <span>ENV</span>
+            <span>HEALTH</span>
             <strong>94</strong>
           </div>
         </section>
@@ -63,22 +63,22 @@ export default function App() {
         <section className="section problem" id="problem">
           <div className="section__inner">
             <p className="eyebrow">问题</p>
-            <h2>环境监测太低，链路先塌</h2>
+            <h2>网络健康太低，体验先塌</h2>
             <p className="section__lede">
-              脏出口、机房指纹、时区错位——任何一项都会把环境分打穿，后续策略全部失效。
+              拥塞出口、跨区绕路、节点抖动——任何一项都会把健康分打穿，请求排队、超时接踵而来。
             </p>
             <ul className="problem__list">
               <li>
-                <strong>出口污染</strong>
-                <span>共享 IP 被反复标记，分数长期趴在警戒线以下。</span>
+                <strong>出口拥塞</strong>
+                <span>共享带宽被挤占，高峰时段延迟飙升，吞吐掉到警戒线以下。</span>
               </li>
               <li>
-                <strong>画像撕裂</strong>
-                <span>浏览器说一套，网络特征另一套，检测模型直接降权。</span>
+                <strong>路径不稳</strong>
+                <span>路由频繁跳变，同一业务忽快忽慢，排障成本居高不下。</span>
               </li>
               <li>
-                <strong>无法复用</strong>
-                <span>临时冲分不可持续，换号换端仍被同一脏谱系拖累。</span>
+                <strong>难以复用</strong>
+                <span>临时换线不可持续，扩容后仍被同一批劣质节点拖累。</span>
               </li>
             </ul>
           </div>
@@ -87,9 +87,9 @@ export default function App() {
         <section className="section score" id="score">
           <div className="section__inner">
             <p className="eyebrow">对比</p>
-            <h2>从警戒线拉回可信区间</h2>
+            <h2>从警戒线拉回稳定区间</h2>
             <p className="section__lede">
-              同一业务路径下，切换 LUCID 纯净节点后，环境监测分数显著回升。
+              同一业务路径下，切换 LUCID 纯净节点后，网络健康分显著回升。
             </p>
             <ScoreCompare />
           </div>
@@ -98,9 +98,9 @@ export default function App() {
         <section className="section method" id="method">
           <div className="section__inner">
             <p className="eyebrow">方法</p>
-            <h2>纯净，不是伪装一层皮</h2>
+            <h2>纯净，是工程质量</h2>
             <p className="section__lede">
-              我们只做一件事：让出口环境本身可信，再把路由与画像锁在同一谱系里。
+              我们只做一件事：让出口本身干净稳定，再把观测、调度与容量锁在同一套运维体系里。
             </p>
             <div className="pillars">
               {pillars.map((item) => (
@@ -118,7 +118,7 @@ export default function App() {
             <p className="hero__brand access__brand">LUCID</p>
             <h2>接入纯净代理网络</h2>
             <p className="section__lede">
-              先测环境分，再扩容节点。适合对信任分敏感、需要稳定出口的产品与增长团队。
+              先看健康分，再扩容节点。适合需要稳定出口与可观测链路的产品与工程团队。
             </p>
             <form
               className="access__form"
@@ -155,7 +155,7 @@ export default function App() {
 
       <footer className="footer">
         <span>LUCID</span>
-        <span>纯净代理网络 · 环境监测可信</span>
+        <span>纯净代理网络 · 链路健康可观测</span>
       </footer>
     </div>
   )

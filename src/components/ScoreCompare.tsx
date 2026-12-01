@@ -71,9 +71,9 @@ export function ScoreCompare() {
   return (
     <div className="score-compare" ref={ref}>
       <article className="score-panel">
-        <p className="score-panel__label">普通代理出口</p>
+        <p className="score-panel__label">普通共享出口</p>
         <AnimatedScore target={38} active={visible} tone="warn" />
-        <p className="score-panel__note">指纹噪点高 · 机房特征明显 · 易被降权</p>
+        <p className="score-panel__note">高峰拥塞 · 抖动明显 · 可用性偏低</p>
       </article>
       <div className="score-compare__arrow" aria-hidden="true">
         <span>切换 LUCID</span>
@@ -81,7 +81,7 @@ export function ScoreCompare() {
       <article className="score-panel score-panel--ok">
         <p className="score-panel__label">LUCID 纯净节点</p>
         <AnimatedScore target={94} active={visible} tone="ok" />
-        <p className="score-panel__note">真人环境谱系 · 低污染出口 · 信任分稳定</p>
+        <p className="score-panel__note">低延迟 · 稳定吞吐 · 健康分可持续</p>
       </article>
     </div>
   )
